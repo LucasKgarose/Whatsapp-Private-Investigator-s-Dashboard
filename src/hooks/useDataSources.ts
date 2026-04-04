@@ -83,6 +83,19 @@ export function useDataSources() {
     (notificationMutation.error as Error | null) ??
     (decryptedDbMutation.error as Error | null);
 
+  const restoreDataSources = useCallback(
+    (
+      sources: DataSourceSummary[],
+      notifEntries: NotificationLogEntry[],
+      dbEntries: DecryptedDbEntry[]
+    ) => {
+      setDataSources(sources);
+      setNotificationLogEntries(notifEntries);
+      setDecryptedDbEntries(dbEntries);
+    },
+    []
+  );
+
   return {
     loadNotificationLog,
     loadDecryptedDatabase,
@@ -91,5 +104,6 @@ export function useDataSources() {
     decryptedDbEntries,
     isLoading,
     error,
+    restoreDataSources,
   };
 }

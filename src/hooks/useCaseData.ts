@@ -24,5 +24,9 @@ export function useCaseData() {
     });
   }, []);
 
-  return { caseInfo, createCase, addNote };
+  const restoreCase = useCallback((restored: CaseInfo) => {
+    setCaseInfo(restored);
+  }, []);
+
+  return { caseInfo, createCase, addNote, restoreCase };
 }

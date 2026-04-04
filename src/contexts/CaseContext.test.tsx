@@ -1,6 +1,21 @@
 import { describe, it, expect } from "vitest";
 import { renderHook } from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { CaseContextProvider, useCaseContext } from "./CaseContext";
+import type { ReactNode } from "react";
+
+function createWrapper() {
+  const queryClient = new QueryClient({
+    defaultOptions: { queries: { retry: false } },
+  });
+  return function Wrapper({ children }: { children: ReactNode }) {
+    return (
+      <QueryClientProvider client={queryClient}>
+        <CaseContextProvider>{children}</CaseContextProvider>
+      </QueryClientProvider>
+    );
+  };
+}
 
 describe("CaseContext", () => {
   it("throws when useCaseContext is used outside CaseContextProvider", () => {
@@ -11,7 +26,7 @@ describe("CaseContext", () => {
 
   it("provides default values when used inside CaseContextProvider", () => {
     const { result } = renderHook(() => useCaseContext(), {
-      wrapper: CaseContextProvider,
+      wrapper: createWrapper(),
     });
 
     expect(result.current.caseInfo).toBeNull();

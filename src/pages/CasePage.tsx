@@ -1,57 +1,29 @@
 import { useState } from "react";
-import { CaseContextProvider } from "@/contexts/CaseContext";
+import { CaseContextProvider, useCaseContext } from "@/contexts/CaseContext";
 import { NavigationPane } from "@/components/NavigationPane";
-
-// Placeholder components — implemented in later tasks
-function ThreadPane() {
-  return (
-    <section aria-label="Thread Pane" style={{ flex: 2, borderLeft: "1px solid #ddd", borderRight: "1px solid #ddd", padding: "1rem", overflowY: "auto" }}>
-      <h2>Thread Pane</h2>
-      <p>Chronological message feed will appear here.</p>
-    </section>
-  );
-}
-
-function MetadataPane() {
-  return (
-    <section aria-label="Metadata Pane" style={{ flex: 1, padding: "1rem", overflowY: "auto" }}>
-      <h2>Metadata Pane</h2>
-      <p>Select a message to view forensic metadata.</p>
-    </section>
-  );
-}
-
-function HeatmapView() {
-  return (
-    <section aria-label="Heatmap View" style={{ padding: "1rem" }}>
-      <h2>Activity Heatmap</h2>
-      <p>Heatmap visualization will appear here.</p>
-    </section>
-  );
-}
-
-function DataGridView() {
-  return (
-    <section aria-label="Data Grid View" style={{ padding: "1rem" }}>
-      <h2>Data Grid</h2>
-      <p>AG Grid high-volume data view will appear here.</p>
-    </section>
-  );
-}
-
-function AuditTrailView() {
-  return (
-    <section aria-label="Audit Trail View" style={{ padding: "1rem" }}>
-      <h2>Audit Trail</h2>
-      <p>Chain of custody log will appear here.</p>
-    </section>
-  );
-}
+import { ThreadPane } from "@/components/ThreadPane";
+import { MetadataPane } from "@/components/MetadataPane";
+import { DataGridView } from "@/components/DataGridView";
+import { HeatmapView } from "@/components/HeatmapView";
+import { AuditTrailView } from "@/components/AuditTrailView";
+import { useHeatmap } from "@/hooks/useHeatmap";
+import { useAuditTrail } from "@/hooks/useAuditTrail";
 
 type ToggleableView = "heatmap" | "datagrid" | "audittrail";
 
 export function CasePage() {
+  return (
+    <CaseContextProvider>
+      <CasePageInner />
+    </CaseContextProvider>
+  );
+}
+
+function CasePageInner() {
   const [activeViews, setActiveViews] = useState<Set<ToggleableView>>(new Set());
+  const { timelineRecords, selectedRecord, actions } = useCaseContext();
+  const { heatmapData, onCellClick } = useHeatmap(timelineRecords, actions.filterByTimeSlot);
+  const { entries: filteredAuditEntries, filter: filterAudit } = useAuditTrail();
 
   const toggleView = (view: ToggleableView) => {
     setActiveViews((prev) => {
@@ -66,7 +38,6 @@ export function CasePage() {
   };
 
   return (
-    <CaseContextProvider>
       <div style={{ display: "flex", flexDirection: "column", height: "100vh" }}>
         {/* View toggle toolbar */}
         <nav aria-label="View toggles" style={{ display: "flex", gap: "0.5rem", padding: "0.5rem 1rem", borderBottom: "1px solid #ddd" }}>
@@ -96,15 +67,14 @@ export function CasePage() {
         {/* Three-pane layout */}
         <div style={{ display: "flex", flex: 1, overflow: "hidden" }}>
           <NavigationPane />
-          <ThreadPane />
-          <MetadataPane />
+          <ThreadPane records={timelineRecords} selectedRecord={selectedRecord} onSelectRecord={actions.selectRecord} />
+          <MetadataPane selectedRecord={selectedRecord} />
         </div>
 
         {/* Toggleable views */}
-        {activeViews.has("heatmap") && <HeatmapView />}
-        {activeViews.has("datagrid") && <DataGridView />}
-        {activeViews.has("audittrail") && <AuditTrailView />}
+        {activeViews.has("heatmap") && <HeatmapView heatmapData={heatmapData} onCellClick={onCellClick} />}
+        {activeViews.has("datagrid") && <DataGridView records={timelineRecords} />}
+        {activeViews.has("audittrail") && <AuditTrailView entries={filteredAuditEntries} onFilter={filterAudit} />}
       </div>
-    </CaseContextProvider>
   );
 }

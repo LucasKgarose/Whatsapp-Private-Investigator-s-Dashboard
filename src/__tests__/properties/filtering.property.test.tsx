@@ -101,3 +101,79 @@ describe("Property 2: Source filtering correctness", () => {
     );
   });
 });
+
+import { render, screen } from "@testing-library/react";
+import { EvidenceRecordRow } from "@/components/EvidenceRecordRow";
+
+// Feature: investigators-dashboard, Property 4: Source-based color mapping
+describe("Property 4: Source-based color mapping", () => {
+  /**
+   * Validates: Requirements 2.1, 2.2
+   *
+   * For any EvidenceRecord, the rendered row background color should be Amber (#FFC107)
+   * when the record's primary source is NOTIFICATION_LOG and Green (#4CAF50) when the
+   * primary source is DECRYPTED_DATABASE.
+   */
+  it("renders Amber background for NOTIFICATION_LOG and Green for DECRYPTED_DATABASE", () => {
+    fc.assert(
+      fc.property(
+        arbEvidenceRecord,
+        (record) => {
+          const onClick = vi.fn();
+          const { unmount } = render(
+            <EvidenceRecordRow record={record} onClick={onClick} />
+          );
+
+          const row = screen.getByTestId("evidence-record-row");
+          const bgColor = row.style.backgroundColor;
+
+          if (record.sources.includes(DataSourceType.NOTIFICATION_LOG)) {
+            // Amber: #FFC107 — browsers may normalize to rgb
+            expect(bgColor).toMatch(/rgb\(255,\s*193,\s*7\)|#FFC107/i);
+          } else if (record.sources.includes(DataSourceType.DECRYPTED_DATABASE)) {
+            // Green: #4CAF50 — browsers may normalize to rgb
+            expect(bgColor).toMatch(/rgb\(76,\s*175,\s*80\)|#4CAF50/i);
+          }
+
+          unmount();
+        }
+      ),
+      { numRuns: 100 }
+    );
+  });
+});
+
+// Feature: investigators-dashboard, Property 11: Evidence gap UI marking
+describe("Property 11: Evidence gap UI marking", () => {
+  /**
+   * Validates: Requirements 4.2
+   *
+   * For any EvidenceRecord where isUserDeleted is true, the rendered row should
+   * contain a visible "User Deleted" indicator.
+   */
+  it("shows 'User Deleted' badge when isUserDeleted is true, hides it when false", () => {
+    fc.assert(
+      fc.property(
+        arbEvidenceRecord,
+        (record) => {
+          const onClick = vi.fn();
+          const { unmount } = render(
+            <EvidenceRecordRow record={record} onClick={onClick} />
+          );
+
+          const badge = screen.queryByTestId("user-deleted-badge");
+
+          if (record.isUserDeleted) {
+            expect(badge).not.toBeNull();
+            expect(badge!.textContent).toContain("User Deleted");
+          } else {
+            expect(badge).toBeNull();
+          }
+
+          unmount();
+        }
+      ),
+      { numRuns: 100 }
+    );
+  });
+});

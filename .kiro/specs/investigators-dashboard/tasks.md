@@ -166,7 +166,7 @@ Incremental build of the React.js forensic investigation dashboard frontend. Eac
 - [x] 6. Checkpoint - Ensure all hook and service tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 7. Implement UI components
+- [x] 7. Implement UI components
   - [x] 7.1 Create `App` component in `src/App.tsx`
     - Wrap application in `QueryClientProvider`
     - Render `CasePage` as main route
@@ -186,11 +186,11 @@ Incremental build of the React.js forensic investigation dashboard frontend. Eac
     - Consume data via `useCaseData`, `useDataSources`, `useEvidenceGaps` hooks
     - _Requirements: 1.2, 4.4, 10.5_
 
-  - [-] 7.4 Write property test for NavigationPane field display
+  - [x] 7.4 Write property test for NavigationPane field display
     - **Property 1: Navigation Pane displays all required case fields**
     - **Validates: Requirements 1.2**
 
-  - [ ] 7.5 Create `ThreadPane` component in `src/components/ThreadPane.tsx`
+  - [x] 7.5 Create `ThreadPane` component in `src/components/ThreadPane.tsx`
     - Render chronological feed of `EvidenceRecordRow` components
     - Apply Amber background for `NOTIFICATION_LOG` source, Green for `DECRYPTED_DATABASE`
     - Show "User Deleted" indicator on gap-flagged records
@@ -198,86 +198,86 @@ Incremental build of the React.js forensic investigation dashboard frontend. Eac
     - Consume data via `useTimeline`, `useSelectedRecord` hooks
     - _Requirements: 1.3, 1.4, 2.1, 2.2, 2.3, 4.2_
 
-  - [ ] 7.6 Write property tests for ThreadPane display
+  - [x] 7.6 Write property tests for ThreadPane display
     - **Property 4: Source-based color mapping**
     - **Property 11: Evidence gap UI marking**
     - **Validates: Requirements 2.1, 2.2, 4.2**
 
-  - [ ] 7.7 Create `MetadataPane` component in `src/components/MetadataPane.tsx`
+  - [x] 7.7 Create `MetadataPane` component in `src/components/MetadataPane.tsx`
     - Display sender ID, Unix epoch timestamp, UTC-formatted timestamp, message status, MD5 hash, SHA-256 hash
     - For user-deleted records: show notification source timestamp, absence confirmation, hash value
     - Consume data via `useSelectedRecord` hook
     - _Requirements: 1.5, 4.3_
 
-  - [ ] 7.8 Write property tests for MetadataPane display
+  - [x] 7.8 Write property tests for MetadataPane display
     - **Property 3: Metadata Pane displays all required record fields**
     - **Property 12: User-deleted record metadata display**
     - **Validates: Requirements 1.5, 4.3**
 
-  - [ ] 7.9 Create `EvidenceRecordRow` component in `src/components/EvidenceRecordRow.tsx`
+  - [x] 7.9 Create `EvidenceRecordRow` component in `src/components/EvidenceRecordRow.tsx`
     - Render single evidence record with source-based background color
     - Show "User Deleted" badge when `isUserDeleted` is true
     - Handle click to select record
     - _Requirements: 2.1, 2.2, 4.2_
 
-  - [ ] 7.10 Create `SourceLegend` component in `src/components/SourceLegend.tsx`
+  - [x] 7.10 Create `SourceLegend` component in `src/components/SourceLegend.tsx`
     - Static component mapping Amber to Notification Log, Green to Decrypted Database
     - _Requirements: 2.3_
 
-  - [ ] 7.11 Create `DataGridView` component in `src/components/DataGridView.tsx`
+  - [x] 7.11 Create `DataGridView` component in `src/components/DataGridView.tsx`
     - Wrap AG Grid with `useDataGrid` hook
     - Wrap in React Error Boundary with fallback UI
     - _Requirements: 6.1, 6.2, 6.3_
 
-  - [ ] 7.12 Write property test for data grid sorting and filtering
+  - [x] 7.12 Write property test for data grid sorting and filtering
     - **Property 15: Data grid sorting and filtering**
     - **Validates: Requirements 6.2**
 
-  - [ ] 7.13 Create `HeatmapView` component in `src/components/HeatmapView.tsx`
+  - [x] 7.13 Create `HeatmapView` component in `src/components/HeatmapView.tsx`
     - Render Chart.js matrix heatmap using `chartjs-chart-matrix` plugin
     - Show tooltip with exact message count on hover
     - Handle cell click to filter timeline
     - Wrap in React Error Boundary with fallback UI
     - _Requirements: 7.1, 7.2, 7.3_
 
-  - [ ] 7.14 Create `AuditTrailView` component in `src/components/AuditTrailView.tsx`
+  - [x] 7.14 Create `AuditTrailView` component in `src/components/AuditTrailView.tsx`
     - Display chronological audit log with filtering by action type and date range
     - Consume data via `useAuditTrail` hook
     - Wrap in React Error Boundary with fallback UI
     - _Requirements: 9.1, 9.3_
 
-  - [ ] 7.15 Create `CaseCreationDialog` component in `src/components/CaseCreationDialog.tsx`
+  - [x] 7.15 Create `CaseCreationDialog` component in `src/components/CaseCreationDialog.tsx`
     - Form for investigator ID, device IMEI, OS version
     - On submit, call `createCase` from `useCaseData`
     - _Requirements: 8.1_
 
-  - [ ] 7.16 Create `FileLoaderButton` component in `src/components/FileLoaderButton.tsx`
+  - [x] 7.16 Create `FileLoaderButton` component in `src/components/FileLoaderButton.tsx`
     - File input accepting `.json` files
     - Trigger `loadNotificationLog` or `loadDecryptedDatabase` from `useDataSources`
     - _Requirements: 3.1, 3.2_
 
-  - [ ] 7.17 Create `ErrorBoundary` component in `src/components/ErrorBoundary.tsx`
+  - [x] 7.17 Create `ErrorBoundary` component in `src/components/ErrorBoundary.tsx`
     - Generic React Error Boundary with customizable fallback UI and retry action
     - Log errors to audit trail when possible
     - _Requirements: 10.1_
 
-- [ ] 8. Wire everything together and case persistence
-  - [ ] 8.1 Wire `CaseContextProvider` to orchestrate all domain hooks and pass values through context
+- [x] 8. Wire everything together and case persistence
+  - [x] 8.1 Wire `CaseContextProvider` to orchestrate all domain hooks and pass values through context
     - Ensure all hooks are instantiated at the provider level and exposed via context value
     - Ensure components only access data through domain hooks, never importing context directly
     - _Requirements: 10.3, 10.4, 10.5, 10.6, 10.8_
 
-  - [ ] 8.2 Implement case state save/restore using localStorage
+  - [x] 8.2 Implement case state save/restore using localStorage
     - Save case metadata, data sources, evidence records, and notes
     - Restore full three-pane layout state when opening an existing case
     - _Requirements: 8.2, 8.3_
 
-  - [ ] 8.3 Write property tests for case persistence
+  - [x] 8.3 Write property tests for case persistence
     - **Property 19: Case-data association invariant**
     - **Property 20: Case state round-trip**
     - **Validates: Requirements 8.2, 8.3**
 
-- [ ] 9. Final checkpoint - Ensure all tests pass
+- [x] 9. Final checkpoint - Ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes
