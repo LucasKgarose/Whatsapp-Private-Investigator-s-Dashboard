@@ -1,0 +1,16 @@
+{
+  "deviceIMEI": 12345,
+  "entries": "not-an-array",
+  "extraField": true,
+  "data": [
+    {
+      "id": 999,
+      "content": null,
+      "timestamp": "not-a-number"
+    },
+    {
+      "sender": "Missing ID Entry",
+      "appPackage": 42
+    }
+  ]
+}

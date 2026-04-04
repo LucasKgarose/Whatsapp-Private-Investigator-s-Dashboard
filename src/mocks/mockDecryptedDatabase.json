@@ -1,0 +1,561 @@
+{
+  "deviceIMEI": "353456789012345",
+  "exportDate": 1736553600000,
+  "entries": [
+    {
+      "id": "db-001",
+      "sender": "John Smith",
+      "content": "Hey, are you coming to the meeting tomorrow?",
+      "timestamp": 1736157601000,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736157660000,
+      "deliveredTimestamp": 1736157601000
+    },
+    {
+      "id": "db-002",
+      "sender": "Sarah Johnson",
+      "content": "I sent the documents you requested",
+      "timestamp": 1736161200800,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736161260000,
+      "deliveredTimestamp": 1736161200800
+    },
+    {
+      "id": "db-003",
+      "sender": "Mike Williams",
+      "content": "Can we reschedule to 3pm?",
+      "timestamp": 1736247601200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736247700000,
+      "deliveredTimestamp": 1736247601200
+    },
+    {
+      "id": "db-004",
+      "sender": "John Smith",
+      "content": "Thanks for the update on the project",
+      "timestamp": 1736251200500,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736251200500
+    },
+    {
+      "id": "db-005",
+      "sender": "Emily Davis",
+      "content": "The client approved the proposal",
+      "timestamp": 1736334001500,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736334060000,
+      "deliveredTimestamp": 1736334001500
+    },
+
+    {
+      "id": "db-006",
+      "sender": "Lisa Chen",
+      "content": "The quarterly report is ready for review",
+      "timestamp": 1736158500500,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736158560000,
+      "deliveredTimestamp": 1736158500500
+    },
+    {
+      "id": "db-007",
+      "sender": "David Brown",
+      "content": "Can you send me the access credentials?",
+      "timestamp": 1736164800600,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736164860000,
+      "deliveredTimestamp": 1736164800600
+    },
+    {
+      "id": "db-008",
+      "sender": "Rachel Green",
+      "content": "Lunch at noon? The usual spot",
+      "timestamp": 1736168400700,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736168460000,
+      "deliveredTimestamp": 1736168400700
+    },
+    {
+      "id": "db-009",
+      "sender": "Tom Anderson",
+      "content": "I finished the code review, looks good",
+      "timestamp": 1736172000400,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736172000400
+    },
+    {
+      "id": "db-010",
+      "sender": "Sarah Johnson",
+      "content": "The server migration is scheduled for Friday",
+      "timestamp": 1736175600900,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736175660000,
+      "deliveredTimestamp": 1736175600900
+    },
+    {
+      "id": "db-011",
+      "sender": "Mike Williams",
+      "content": "Did you see the email from the vendor?",
+      "timestamp": 1736179200300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736179260000,
+      "deliveredTimestamp": 1736179200300
+    },
+    {
+      "id": "db-012",
+      "sender": "Emily Davis",
+      "content": "I updated the spreadsheet with new figures",
+      "timestamp": 1736182800600,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736182800600
+    },
+    {
+      "id": "db-013",
+      "sender": "John Smith",
+      "content": "Great work on the presentation today",
+      "timestamp": 1736186400200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736186460000,
+      "deliveredTimestamp": 1736186400200
+    },
+    {
+      "id": "db-014",
+      "sender": "Lisa Chen",
+      "content": "Can we push the deadline to next week?",
+      "timestamp": 1736190000800,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736190060000,
+      "deliveredTimestamp": 1736190000800
+    },
+    {
+      "id": "db-015",
+      "sender": "David Brown",
+      "content": "The backup completed successfully",
+      "timestamp": 1736193600500,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736193660000,
+      "deliveredTimestamp": 1736193600500
+    },
+
+    {
+      "id": "db-016",
+      "sender": "Rachel Green",
+      "content": "Happy birthday! Hope you have a great day",
+      "timestamp": 1736244000400,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736244060000,
+      "deliveredTimestamp": 1736244000400
+    },
+    {
+      "id": "db-017",
+      "sender": "Tom Anderson",
+      "content": "The API endpoint is returning 500 errors",
+      "timestamp": 1736248500300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736248560000,
+      "deliveredTimestamp": 1736248500300
+    },
+    {
+      "id": "db-018",
+      "sender": "Lisa Chen",
+      "content": "I need your signature on the contract",
+      "timestamp": 1736254800700,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736254800700
+    },
+    {
+      "id": "db-019",
+      "sender": "David Brown",
+      "content": "Meeting room B is booked for 2pm",
+      "timestamp": 1736258400200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736258460000,
+      "deliveredTimestamp": 1736258400200
+    },
+    {
+      "id": "db-020",
+      "sender": "Emily Davis",
+      "content": "The new hire starts on Monday",
+      "timestamp": 1736262000600,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736262060000,
+      "deliveredTimestamp": 1736262000600
+    },
+    {
+      "id": "db-021",
+      "sender": "Mike Williams",
+      "content": "I left the package at reception",
+      "timestamp": 1736265600400,
+      "status": "DELETED",
+      "isDeleted": true,
+      "readTimestamp": 1736265660000,
+      "deliveredTimestamp": 1736265600400
+    },
+    {
+      "id": "db-022",
+      "sender": "John Smith",
+      "content": "Check the shared drive for the updated files",
+      "timestamp": 1736269200800,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736269260000,
+      "deliveredTimestamp": 1736269200800
+    },
+    {
+      "id": "db-023",
+      "sender": "Sarah Johnson",
+      "content": "The client wants a demo next Thursday",
+      "timestamp": 1736272800500,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736272860000,
+      "deliveredTimestamp": 1736272800500
+    },
+    {
+      "id": "db-024",
+      "sender": "Rachel Green",
+      "content": "Traffic is terrible, running 20 min late",
+      "timestamp": 1736276400300,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736276400300
+    },
+    {
+      "id": "db-025",
+      "sender": "Tom Anderson",
+      "content": "Deployed the hotfix to production",
+      "timestamp": 1736280000600,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736280060000,
+      "deliveredTimestamp": 1736280000600
+    },
+
+    {
+      "id": "db-026",
+      "sender": "Lisa Chen",
+      "content": "The budget approval came through",
+      "timestamp": 1736330400400,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736330460000,
+      "deliveredTimestamp": 1736330400400
+    },
+    {
+      "id": "db-027",
+      "sender": "David Brown",
+      "content": "Can you cover my shift tomorrow?",
+      "timestamp": 1736335800700,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736335860000,
+      "deliveredTimestamp": 1736335800700
+    },
+    {
+      "id": "db-028",
+      "sender": "Emily Davis",
+      "content": "The printer on floor 3 is jammed again",
+      "timestamp": 1736344800500,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736344800500
+    },
+    {
+      "id": "db-029",
+      "sender": "Mike Williams",
+      "content": "Reminder: team standup at 9am sharp",
+      "timestamp": 1736348400200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736348460000,
+      "deliveredTimestamp": 1736348400200
+    },
+    {
+      "id": "db-030",
+      "sender": "John Smith",
+      "content": "I forwarded the invoice to accounting",
+      "timestamp": 1736352000800,
+      "status": "DELETED",
+      "isDeleted": true,
+      "readTimestamp": 1736352060000,
+      "deliveredTimestamp": 1736352000800
+    },
+    {
+      "id": "db-031",
+      "sender": "Sarah Johnson",
+      "content": "The test results look promising",
+      "timestamp": 1736355600300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736355660000,
+      "deliveredTimestamp": 1736355600300
+    },
+    {
+      "id": "db-032",
+      "sender": "Rachel Green",
+      "content": "Found a great restaurant for the team dinner",
+      "timestamp": 1736359200600,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736359260000,
+      "deliveredTimestamp": 1736359200600
+    },
+    {
+      "id": "db-033",
+      "sender": "Tom Anderson",
+      "content": "The SSL certificate expires next month",
+      "timestamp": 1736362800400,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736362860000,
+      "deliveredTimestamp": 1736362800400
+    },
+    {
+      "id": "db-034",
+      "sender": "Lisa Chen",
+      "content": "Please review the attached proposal",
+      "timestamp": 1736366400200,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736366400200
+    },
+    {
+      "id": "db-035",
+      "sender": "David Brown",
+      "content": "The VPN connection keeps dropping",
+      "timestamp": 1736370000500,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736370060000,
+      "deliveredTimestamp": 1736370000500
+    },
+
+    {
+      "id": "db-036",
+      "sender": "Emily Davis",
+      "content": "Confirmed the venue for the offsite",
+      "timestamp": 1736416800300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736416860000,
+      "deliveredTimestamp": 1736416800300
+    },
+    {
+      "id": "db-037",
+      "sender": "Mike Williams",
+      "content": "The warehouse inventory count is off",
+      "timestamp": 1736421600700,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736421660000,
+      "deliveredTimestamp": 1736421600700
+    },
+    {
+      "id": "db-038",
+      "sender": "John Smith",
+      "content": "Let me know when you're free to chat",
+      "timestamp": 1736431200400,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736431200400
+    },
+    {
+      "id": "db-039",
+      "sender": "Sarah Johnson",
+      "content": "I submitted the expense report",
+      "timestamp": 1736434800600,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736434860000,
+      "deliveredTimestamp": 1736434800600
+    },
+    {
+      "id": "db-040",
+      "sender": "Rachel Green",
+      "content": "The parking lot will be closed this weekend",
+      "timestamp": 1736438400200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736438460000,
+      "deliveredTimestamp": 1736438400200
+    },
+    {
+      "id": "db-041",
+      "sender": "Tom Anderson",
+      "content": "Pushed the feature branch for review",
+      "timestamp": 1736442000800,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736442060000,
+      "deliveredTimestamp": 1736442000800
+    },
+    {
+      "id": "db-042",
+      "sender": "Lisa Chen",
+      "content": "The compliance audit is next Tuesday",
+      "timestamp": 1736445600500,
+      "status": "DELETED",
+      "isDeleted": true,
+      "readTimestamp": 1736445660000,
+      "deliveredTimestamp": 1736445600500
+    },
+    {
+      "id": "db-043",
+      "sender": "David Brown",
+      "content": "New security patches need to be applied",
+      "timestamp": 1736449200300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736449260000,
+      "deliveredTimestamp": 1736449200300
+    },
+    {
+      "id": "db-044",
+      "sender": "Alex Turner",
+      "content": "Can you pick up the documents from the office?",
+      "timestamp": 1736452800600,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736452800600
+    },
+    {
+      "id": "db-045",
+      "sender": "Unknown Contact",
+      "content": "Package delivered to your address",
+      "timestamp": 1736456400400,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736456460000,
+      "deliveredTimestamp": 1736456400400
+    },
+
+    {
+      "id": "db-046",
+      "sender": "John Smith",
+      "content": "The board meeting went well",
+      "timestamp": 1736503200700,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736503260000,
+      "deliveredTimestamp": 1736503200700
+    },
+    {
+      "id": "db-047",
+      "sender": "Emily Davis",
+      "content": "Sending you the revised timeline",
+      "timestamp": 1736506800200,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736506860000,
+      "deliveredTimestamp": 1736506800200
+    },
+    {
+      "id": "db-048",
+      "sender": "Mike Williams",
+      "content": "The network switch needs replacing",
+      "timestamp": 1736510400500,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736510400500
+    },
+    {
+      "id": "db-049",
+      "sender": "Sarah Johnson",
+      "content": "Confirmed the flight for the conference",
+      "timestamp": 1736514000800,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736514060000,
+      "deliveredTimestamp": 1736514000800
+    },
+    {
+      "id": "db-050",
+      "sender": "Tom Anderson",
+      "content": "Database migration completed without errors",
+      "timestamp": 1736517600300,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736517660000,
+      "deliveredTimestamp": 1736517600300
+    },
+    {
+      "id": "db-051",
+      "sender": "Rachel Green",
+      "content": "The catering order has been placed for the event",
+      "timestamp": 1736160000000,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736160060000,
+      "deliveredTimestamp": 1736160000000
+    },
+    {
+      "id": "db-052",
+      "sender": "Tom Anderson",
+      "content": "Merged the pull request into main branch",
+      "timestamp": 1736250000000,
+      "status": "DELIVERED",
+      "isDeleted": false,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736250000000
+    },
+    {
+      "id": "db-053",
+      "sender": "Lisa Chen",
+      "content": "The vendor sent the updated pricing sheet",
+      "timestamp": 1736340000000,
+      "status": "READ",
+      "isDeleted": false,
+      "readTimestamp": 1736340060000,
+      "deliveredTimestamp": 1736340000000
+    },
+    {
+      "id": "db-054",
+      "sender": "David Brown",
+      "content": "Firewall rules have been updated as requested",
+      "timestamp": 1736430000000,
+      "status": "DELETED",
+      "isDeleted": true,
+      "readTimestamp": 1736430060000,
+      "deliveredTimestamp": 1736430000000
+    },
+    {
+      "id": "db-055",
+      "sender": "Emily Davis",
+      "content": "The marketing campaign goes live tomorrow",
+      "timestamp": 1736520000000,
+      "status": "DELETED",
+      "isDeleted": true,
+      "readTimestamp": null,
+      "deliveredTimestamp": 1736520000000
+    }
+  ]
+}
